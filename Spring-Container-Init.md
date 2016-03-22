@@ -5,3 +5,28 @@
 ## Annotation-based container configuration
 ## Java-based container configuration
 ## 用户自定义的配置方式
+
+org.springframework.web.context.ContextLoaderListener#contextInitialized
+org.springframework.web.context.ContextLoader#initWebApplicationContext
+org.springframework.web.context.ContextLoader#createWebApplicationContext
+org.springframework.context.support.AbstractApplicationContext#refresh
+org.springframework.context.support.AbstractApplicationContext#obtainFreshBeanFactory
+org.springframework.context.support.AbstractRefreshableApplicationContext#refreshBeanFactory
+org.springframework.context.support.AbstractRefreshableApplicationContext#createBeanFactory
+org.springframework.web.context.support.XmlWebApplicationContext#loadBeanDefinitions(org.springframework.beans.factory.support.DefaultListableBeanFactory)
+org.springframework.web.context.support.XmlWebApplicationContext#loadBeanDefinitions(org.springframework.beans.factory.xml.XmlBeanDefinitionReader)
+org.springframework.beans.factory.support.AbstractBeanDefinitionReader#loadBeanDefinitions(java.lang.String)
+org.springframework.beans.factory.xml.XmlBeanDefinitionReader#loadBeanDefinitions(org.springframework.core.io.support.EncodedResource)
+org.springframework.beans.factory.xml.DefaultBeanDefinitionDocumentReader#registerBeanDefinitions
+org.springframework.beans.factory.xml.DefaultBeanDefinitionDocumentReader#parseBeanDefinitions
+
+	org.springframework.beans.factory.xml.DefaultBeanDefinitionDocumentReader#parseDefaultElement
+	org.springframework.beans.factory.xml.DefaultBeanDefinitionDocumentReader#processBeanDefinition
+	org.springframework.beans.factory.xml.BeanDefinitionParserDelegate
+	org.springframework.beans.factory.support.DefaultListableBeanFactory#registerBeanDefinition
+	
+	org.springframework.beans.factory.xml.BeanDefinitionParserDelegate#parseCustomElement(org.w3c.dom.Element, org.springframework.beans.factory.	config.BeanDefinition)
+	org.springframework.beans.factory.xml.DefaultNamespaceHandlerResolver.createReaderContext
+	org.springframework.beans.factory.xml.DefaultNamespaceHandlerResolver.createDefaultNamespaceHandlerResolver
+	spring.handlers
+	org.springframework.context.config.ContextNamespaceHandler
